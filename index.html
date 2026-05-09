@@ -1,0 +1,1533 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="Celeste Loh Real Estate Singapore — Premium property consultant offering luxury residential sales, rentals, and investment advisory. 5.0★ Google rated.">
+  <title>Celeste Loh Real Estate Singapore | Luxury Property Consultant</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&display=swap"
+    rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://code.iconify.design/3/3.1.0/iconify.min.js"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            gold: { 50: '#FDF8E8', 100: '#F9ECBF', 200: '#F0D97A', 300: '#E2CC7E', 400: '#D4B94E', 500: '#C9A84C', 600: '#A68A3E', 700: '#836C30', 800: '#604E22', 900: '#3D3014' },
+            leaf: { 50: '#F0F7E6', 100: '#DCEDC8', 200: '#B9DB8A', 300: '#9CCC65', 400: '#8BC34A', 500: '#7CB342', 600: '#558B2F', 700: '#33691E', 800: '#1B5E20', 900: '#0D3B12' }
+          },
+          fontFamily: {
+            display: ['Playfair Display', 'serif'],
+            body: ['Inter', 'sans-serif']
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background: #0A0A0A;
+      color: #fff;
+      overflow-x: hidden;
+    }
+
+    ::selection {
+      background: #C9A84C;
+      color: #000;
+    }
+
+    ::-webkit-scrollbar {
+      width: 6px;
+    }
+
+    ::-webkit-scrollbar-track {
+      background: #0A0A0A;
+    }
+
+    ::-webkit-scrollbar-thumb {
+      background: #C9A84C;
+      border-radius: 3px;
+    }
+
+    ::-webkit-scrollbar-thumb:hover {
+      background: #D4B94E;
+    }
+
+    .font-display {
+      font-family: 'Playfair Display', serif;
+    }
+
+    @keyframes fadeInUp {
+      from {
+        opacity: 0;
+        transform: translateY(30px);
+      }
+
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @keyframes float {
+
+      0%,
+      100% {
+        transform: translateY(0px);
+      }
+
+      50% {
+        transform: translateY(-8px);
+      }
+    }
+
+    @keyframes pulse-gold {
+
+      0%,
+      100% {
+        box-shadow: 0 0 8px rgba(201, 168, 76, 0.4);
+      }
+
+      50% {
+        box-shadow: 0 0 20px rgba(201, 168, 76, 0.7);
+      }
+    }
+
+    .animate-in {
+      opacity: 0;
+      transform: translateY(30px);
+      transition: all 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    .animate-in.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .delay-100 {
+      transition-delay: 0.1s;
+    }
+
+    .delay-200 {
+      transition-delay: 0.2s;
+    }
+
+    .delay-300 {
+      transition-delay: 0.3s;
+    }
+
+    .delay-400 {
+      transition-delay: 0.4s;
+    }
+
+    .glass {
+      background: rgba(255, 255, 255, 0.05);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    .glass-gold {
+      background: rgba(201, 168, 76, 0.08);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border: 1px solid rgba(201, 168, 76, 0.15);
+    }
+
+    .glass-leaf {
+      background: rgba(139, 195, 74, 0.08);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border: 1px solid rgba(139, 195, 74, 0.15);
+    }
+
+    .gold-gradient {
+      background: linear-gradient(135deg, #C9A84C, #E2CC7E, #C9A84C);
+    }
+
+    .gold-text {
+      background: linear-gradient(135deg, #E2CC7E, #C9A84C, #E2CC7E);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+
+    .leaf-gradient {
+      background: linear-gradient(135deg, #7CB342, #9CCC65, #7CB342);
+    }
+
+    .hero-overlay {
+      background: linear-gradient(135deg, rgba(10, 10, 10, 0.92) 0%, rgba(10, 10, 10, 0.7) 50%, rgba(10, 10, 10, 0.4) 100%);
+    }
+
+    .property-card:hover .property-img {
+      transform: scale(1.08);
+    }
+
+    .property-card:hover .property-overlay {
+      opacity: 1;
+    }
+
+    .nav-link {
+      position: relative;
+    }
+
+    .nav-link::after {
+      content: '';
+      position: absolute;
+      bottom: -4px;
+      left: 0;
+      width: 0;
+      height: 2px;
+      background: #C9A84C;
+      transition: width 0.3s ease;
+    }
+
+    .nav-link:hover::after {
+      width: 100%;
+    }
+
+    .btn-gold {
+      background: linear-gradient(135deg, #C9A84C, #A68A3E);
+      color: #0A0A0A;
+      font-weight: 600;
+      border-radius: 9999px;
+      transition: all 0.3s ease;
+      box-shadow: 0 4px 15px rgba(201, 168, 76, 0.3);
+    }
+
+    .btn-gold:hover {
+      background: linear-gradient(135deg, #E2CC7E, #C9A84C);
+      box-shadow: 0 6px 25px rgba(201, 168, 76, 0.5);
+      transform: translateY(-2px);
+    }
+
+    .btn-outline-gold {
+      border: 1px solid rgba(201, 168, 76, 0.5);
+      color: #C9A84C;
+      border-radius: 9999px;
+      transition: all 0.3s ease;
+    }
+
+    .btn-outline-gold:hover {
+      background: rgba(201, 168, 76, 0.1);
+      border-color: #C9A84C;
+    }
+
+    .section-divider {
+      height: 1px;
+      background: linear-gradient(90deg, transparent, rgba(201, 168, 76, 0.3), transparent);
+    }
+
+    .floating-enquiry {
+      animation: pulse-gold 2s ease-in-out infinite;
+    }
+
+    .testimonial-track {
+      display: flex;
+      transition: transform 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    select {
+      appearance: none;
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 12 12'%3E%3Cpath fill='%23C9A84C' d='M6 8L1 3h10z'/%3E%3C/svg%3E");
+      background-repeat: no-repeat;
+      background-position: right 12px center;
+    }
+
+    .masonry-grid {
+      columns: 3;
+      column-gap: 1.5rem;
+    }
+
+    .masonry-grid>* {
+      break-inside: avoid;
+      margin-bottom: 1.5rem;
+    }
+
+    @media(max-width:1023px) {
+      .masonry-grid {
+        columns: 2;
+      }
+    }
+
+    @media(max-width:639px) {
+      .masonry-grid {
+        columns: 1;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Floating Enquiry Button - Center Left -->
+  <button onclick="openEnquiry()"
+    class="floating-enquiry fixed left-4 top-1/2 -translate-y-1/2 z-50 flex flex-col items-center gap-2 glass-gold rounded-2xl px-3 py-5 cursor-pointer group transition-all duration-300 hover:scale-105">
+    <span class="iconify text-gold-400 text-2xl group-hover:text-gold-300 transition-colors"
+      data-icon="mdi:message-text-outline"></span>
+    <span class="text-[10px] font-semibold text-gold-400 group-hover:text-gold-300 transition-colors"
+      style="writing-mode:vertical-rl;text-orientation:mixed;letter-spacing:0.1em;">ENQUIRY</span>
+  </button>
+
+  <!-- Floating Social Media - Bottom Right -->
+  <div class="fixed bottom-6 right-6 z-50 flex flex-col gap-3">
+    <a href="https://wa.me/6597700775" target="_blank"
+      class="glass w-11 h-11 rounded-full flex items-center justify-center hover:bg-green-600/20 transition-all duration-300 group"
+      title="WhatsApp">
+      <span class="iconify text-leaf-400 text-lg group-hover:scale-110 transition-transform"
+        data-icon="mdi:whatsapp"></span>
+    </a>
+    <a href="#"
+      class="glass w-11 h-11 rounded-full flex items-center justify-center hover:bg-gold-500/20 transition-all duration-300 group"
+      title="TikTok">
+      <span class="iconify text-gold-400 text-lg group-hover:scale-110 transition-transform"
+        data-icon="ic:baseline-tiktok"></span>
+    </a>
+    <a href="#"
+      class="glass w-11 h-11 rounded-full flex items-center justify-center hover:bg-red-500/20 transition-all duration-300 group"
+      title="YouTube">
+      <span class="iconify text-red-400 text-lg group-hover:scale-110 transition-transform"
+        data-icon="mdi:youtube"></span>
+    </a>
+    <a href="#"
+      class="glass w-11 h-11 rounded-full flex items-center justify-center hover:bg-leaf-500/20 transition-all duration-300 group"
+      title="Email">
+      <span class="iconify text-leaf-300 text-lg group-hover:scale-110 transition-transform"
+        data-icon="mdi:email-outline"></span>
+    </a>
+  </div>
+
+  <!-- Enquiry Modal -->
+  <div id="enquiryModal" class="fixed inset-0 z-[100] hidden items-center justify-center p-4">
+    <div class="absolute inset-0 bg-black/70 backdrop-blur-sm" onclick="closeEnquiry()"></div>
+    <div class="relative glass-gold rounded-3xl p-8 md:p-10 max-w-lg w-full animate-[fadeInUp_0.4s_ease]">
+      <button onclick="closeEnquiry()" class="absolute top-4 right-4 text-gold-400 hover:text-white transition-colors">
+        <span class="iconify text-2xl" data-icon="mdi:close"></span>
+      </button>
+      <h3 class="font-display text-2xl md:text-3xl font-bold gold-text mb-2">Enquire Now</h3>
+      <p class="text-neutral-400 text-sm mb-6">Let Celeste help you find your dream property in Singapore.</p>
+      <form onsubmit="submitEnquiry(event)" class="space-y-4">
+        <input type="text" placeholder="Full Name" required
+          class="w-full bg-white/5 border border-white/10 rounded-xl px-4 py-3 text-white placeholder:text-neutral-500 focus:outline-none focus:border-gold-500/50 transition-colors">
+        <input type="email" placeholder="Email Address" required
+          class="w-full bg-white/5 border border-white/10 rounded-xl px-4 py-3 text-white placeholder:text-neutral-500 focus:outline-none focus:border-gold-500/50 transition-colors">
+        <input type="tel" placeholder="Phone Number"
+          class="w-full bg-white/5 border border-white/10 rounded-xl px-4 py-3 text-white placeholder:text-neutral-500 focus:outline-none focus:border-gold-500/50 transition-colors">
+        <select
+          class="w-full bg-white/5 border border-white/10 rounded-xl px-4 py-3 text-neutral-400 focus:outline-none focus:border-gold-500/50 transition-colors pr-10">
+          <option value="">Property Type</option>
+          <option>Residential Sale</option>
+          <option>Luxury Rental</option>
+          <option>Investment Property</option>
+          <option>Commercial</option>
+        </select>
+        <textarea placeholder="Your Message" rows="3"
+          class="w-full bg-white/5 border border-white/10 rounded-xl px-4 py-3 text-white placeholder:text-neutral-500 focus:outline-none focus:border-gold-500/50 transition-colors resize-none"></textarea>
+        <button type="submit" class="btn-gold w-full py-3.5 text-sm tracking-wider uppercase">Submit Enquiry</button>
+      </form>
+      <p id="enquirySuccess" class="hidden text-leaf-400 text-sm text-center mt-4 font-medium">✓ Thank you! Celeste will
+        be in touch soon.</p>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header id="header" class="fixed top-0 left-0 right-0 z-[60] transition-all duration-500">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-16 md:h-20">
+        <a href="#" class="flex items-center gap-2">
+          <span class="font-display text-xl md:text-2xl font-bold gold-text tracking-tight">Celeste Loh</span>
+          <span
+            class="hidden sm:inline text-[10px] uppercase tracking-[0.2em] text-neutral-500 border-l border-neutral-700 pl-2 ml-1">Real
+            Estate</span>
+        </a>
+        <nav class="hidden lg:flex items-center gap-8">
+          <a href="#about" class="nav-link text-sm text-neutral-300 hover:text-gold-400 transition-colors">About</a>
+          <a href="#services"
+            class="nav-link text-sm text-neutral-300 hover:text-gold-400 transition-colors">Services</a>
+          <a href="#properties"
+            class="nav-link text-sm text-neutral-300 hover:text-gold-400 transition-colors">Properties</a>
+          <a href="#testimonials"
+            class="nav-link text-sm text-neutral-300 hover:text-gold-400 transition-colors">Reviews</a>
+          <a href="#pricing" class="nav-link text-sm text-neutral-300 hover:text-gold-400 transition-colors">Pricing</a>
+          <a href="#events" class="nav-link text-sm text-neutral-300 hover:text-gold-400 transition-colors">Events</a>
+          <a href="#contact" class="nav-link text-sm text-neutral-300 hover:text-gold-400 transition-colors">Contact</a>
+        </nav>
+        <div class="hidden lg:flex items-center gap-4">
+          <a href="tel:+6597700775"
+            class="text-sm text-gold-400 hover:text-gold-300 transition-colors flex items-center gap-1.5">
+            <span class="iconify text-base" data-icon="mdi:phone-outline"></span>
+            +65 9770 0775
+          </a>
+          <button onclick="openEnquiry()" class="btn-gold px-6 py-2.5 text-xs tracking-wider uppercase">Book
+            Consultation</button>
+        </div>
+        <button id="menuToggle" onclick="toggleMenu()"
+          class="lg:hidden w-10 h-10 flex flex-col items-center justify-center gap-1.5 z-[75]">
+          <span id="bar1" class="w-6 h-[2px] bg-gold-400 transition-all duration-300"></span>
+          <span id="bar2" class="w-6 h-[2px] bg-gold-400 transition-all duration-300"></span>
+          <span id="bar3" class="w-4 h-[2px] bg-gold-400 transition-all duration-300 ml-auto"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Menu Overlay -->
+  <div id="mobileMenu"
+    class="fixed inset-0 z-[70] translate-x-full transition-transform duration-500 ease-[cubic-bezier(0.16,1,0.3,1)]">
+    <div class="absolute inset-0 bg-[#0A0A0A]/95 backdrop-blur-xl"></div>
+    <div class="relative h-full flex flex-col justify-center px-8">
+      <nav class="space-y-6">
+        <a href="#about" onclick="toggleMenu()"
+          class="block font-display text-3xl font-medium text-white hover:text-gold-400 transition-colors">About</a>
+        <a href="#services" onclick="toggleMenu()"
+          class="block font-display text-3xl font-medium text-white hover:text-gold-400 transition-colors">Services</a>
+        <a href="#properties" onclick="toggleMenu()"
+          class="block font-display text-3xl font-medium text-white hover:text-gold-400 transition-colors">Properties</a>
+        <a href="#testimonials" onclick="toggleMenu()"
+          class="block font-display text-3xl font-medium text-white hover:text-gold-400 transition-colors">Reviews</a>
+        <a href="#pricing" onclick="toggleMenu()"
+          class="block font-display text-3xl font-medium text-white hover:text-gold-400 transition-colors">Pricing</a>
+        <a href="#events" onclick="toggleMenu()"
+          class="block font-display text-3xl font-medium text-white hover:text-gold-400 transition-colors">Events</a>
+        <a href="#contact" onclick="toggleMenu()"
+          class="block font-display text-3xl font-medium text-white hover:text-gold-400 transition-colors">Contact</a>
+      </nav>
+      <div class="mt-10 pt-8 border-t border-white/10 space-y-4">
+        <a href="tel:+6597700775" class="flex items-center gap-3 text-gold-400 text-lg">
+          <span class="iconify" data-icon="mdi:phone"></span> +65 9770 0775
+        </a>
+        <button onclick="openEnquiry()" class="btn-gold px-8 py-3 text-sm tracking-wider uppercase mt-4">Book
+          Consultation</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== 1. HERO SECTION ===== -->
+  <section class="relative min-h-screen flex items-center overflow-hidden">
+    <div class="absolute inset-0">
+      <img src="https://images.unsplash.com/photo-1525625293386-3f8f99389edd?w=1920&h=1080&fit=crop"
+        alt="Singapore Marina Bay Skyline Luxury Real Estate" class="w-full h-full object-cover">
+      <div class="hero-overlay absolute inset-0"></div>
+    </div>
+    <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full pt-24 pb-16 md:pt-32 md:pb-24">
+      <div class="grid lg:grid-cols-2 gap-8 lg:gap-16 items-center">
+        <div class="space-y-6 md:space-y-8">
+          <div class="inline-flex items-center gap-2 glass-gold rounded-full px-4 py-2">
+            <span class="iconify text-gold-400" data-icon="mdi:star"></span>
+            <span class="text-xs font-medium text-gold-300 tracking-wider uppercase">5.0★ Google Rated · 45
+              Reviews</span>
+          </div>
+          <h1 class="font-display text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold leading-[1.05] tracking-tight">
+            Elevate Your <br><span class="gold-text">Singapore</span> Living
+          </h1>
+          <p class="text-neutral-300 text-base md:text-lg max-w-xl leading-relaxed">
+            Award-winning realtor Celeste Loh brings unparalleled expertise, personalised service, and a passion for
+            helping you find the perfect home in Singapore's finest neighbourhoods.
+          </p>
+          <div class="flex flex-wrap gap-4 pt-2">
+            <button onclick="openEnquiry()"
+              class="btn-gold px-8 py-3.5 text-sm tracking-wider uppercase flex items-center gap-2">
+              <span class="iconify" data-icon="mdi:magnify"></span> Find Your Property
+            </button>
+            <a href="#properties"
+              class="btn-outline-gold px-8 py-3.5 text-sm tracking-wider uppercase flex items-center gap-2">
+              View Listings <span class="iconify" data-icon="mdi:arrow-right"></span>
+            </a>
+          </div>
+          <div class="flex items-center gap-6 pt-4">
+            <div class="text-center">
+              <div class="font-display text-2xl font-bold gold-text">500+</div>
+              <div class="text-[10px] uppercase tracking-wider text-neutral-500">Properties Sold</div>
+            </div>
+            <div class="w-px h-10 bg-white/10"></div>
+            <div class="text-center">
+              <div class="font-display text-2xl font-bold gold-text">12+</div>
+              <div class="text-[10px] uppercase tracking-wider text-neutral-500">Years Experience</div>
+            </div>
+            <div class="w-px h-10 bg-white/10"></div>
+            <div class="text-center">
+              <div class="font-display text-2xl font-bold gold-text">100%</div>
+              <div class="text-[10px] uppercase tracking-wider text-neutral-500">Client Satisfaction</div>
+            </div>
+          </div>
+        </div>
+        <div class="relative hidden lg:block">
+          <div class="relative rounded-3xl overflow-hidden shadow-2xl" style="animation:float 4s ease-in-out infinite;">
+            <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=800&h=900&fit=crop"
+              alt="Luxury Singapore Condominium Interior Living Room" class="w-full h-[550px] object-cover">
+            <div class="absolute inset-0 bg-gradient-to-t from-black/50 via-transparent to-transparent"></div>
+            <div class="absolute bottom-6 left-6 right-6 glass-gold rounded-2xl p-4">
+              <div class="flex items-center justify-between">
+                <div>
+                  <div class="text-sm font-semibold text-white">Featured Listing</div>
+                  <div class="text-xs text-gold-300">Orchard Road Penthouse</div>
+                </div>
+                <div class="text-right">
+                  <div class="font-display text-xl font-bold gold-text">$8.5M</div>
+                  <div class="text-[10px] text-neutral-400">5 Bed · 6 Bath</div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="absolute -top-4 -right-4 glass-leaf rounded-2xl p-4"
+            style="animation:float 5s ease-in-out infinite; animation-delay:1s;">
+            <span class="iconify text-leaf-400 text-3xl" data-icon="mdi:shield-check"></span>
+            <div class="text-[10px] text-leaf-300 mt-1 font-medium">Verified Agent</div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="absolute bottom-8 left-1/2 -translate-x-1/2 flex flex-col items-center gap-2 animate-bounce">
+      <span class="text-[10px] uppercase tracking-[0.2em] text-neutral-500">Scroll</span>
+      <span class="iconify text-gold-400 text-xl" data-icon="mdi:chevron-down"></span>
+    </div>
+  </section>
+
+  <!-- ===== 2. PROPERTY FILTER ===== -->
+  <section class="relative z-20 -mt-8 md:-mt-12">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6">
+      <div class="glass-gold rounded-2xl md:rounded-3xl p-4 md:p-6 shadow-2xl">
+        <div class="grid grid-cols-2 md:grid-cols-5 gap-3 md:gap-4">
+          <div class="col-span-2 md:col-span-1">
+            <label class="text-[10px] uppercase tracking-wider text-gold-400 font-medium mb-1.5 block">Location</label>
+            <select
+              class="w-full bg-white/5 border border-white/10 rounded-xl px-3 py-2.5 text-sm text-white focus:outline-none focus:border-gold-500/50 pr-8">
+              <option>All Singapore</option>
+              <option>Orchard</option>
+              <option>Marina Bay</option>
+              <option>Sentosa</option>
+              <option>Holland Village</option>
+              <option>Tanjong Pagar</option>
+              <option>Johor Bahru</option>
+            </select>
+          </div>
+          <div>
+            <label class="text-[10px] uppercase tracking-wider text-gold-400 font-medium mb-1.5 block">Type</label>
+            <select
+              class="w-full bg-white/5 border border-white/10 rounded-xl px-3 py-2.5 text-sm text-white focus:outline-none focus:border-gold-500/50 pr-8">
+              <option>All Types</option>
+              <option>Condo</option>
+              <option>Landed</option>
+              <option>Penthouse</option>
+              <option>HDB</option>
+              <option>Commercial</option>
+            </select>
+          </div>
+          <div>
+            <label class="text-[10px] uppercase tracking-wider text-gold-400 font-medium mb-1.5 block">Price
+              Range</label>
+            <select
+              class="w-full bg-white/5 border border-white/10 rounded-xl px-3 py-2.5 text-sm text-white focus:outline-none focus:border-gold-500/50 pr-8">
+              <option>Any Price</option>
+              <option>$500K - $1M</option>
+              <option>$1M - $3M</option>
+              <option>$3M - $5M</option>
+              <option>$5M - $10M</option>
+              <option>$10M+</option>
+            </select>
+          </div>
+          <div>
+            <label class="text-[10px] uppercase tracking-wider text-gold-400 font-medium mb-1.5 block">Bedrooms</label>
+            <select
+              class="w-full bg-white/5 border border-white/10 rounded-xl px-3 py-2.5 text-sm text-white focus:outline-none focus:border-gold-500/50 pr-8">
+              <option>Any</option>
+              <option>1+</option>
+              <option>2+</option>
+              <option>3+</option>
+              <option>4+</option>
+              <option>5+</option>
+            </select>
+          </div>
+          <div class="col-span-2 md:col-span-1 flex items-end">
+            <button
+              class="btn-gold w-full py-2.5 text-sm tracking-wider uppercase flex items-center justify-center gap-2">
+              <span class="iconify" data-icon="mdi:magnify"></span> Search
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 3. ABOUT US ===== -->
+  <section id="about" class="py-20 md:py-32">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid lg:grid-cols-2 gap-12 lg:gap-20 items-center">
+        <div class="relative animate-in">
+          <div class="relative rounded-3xl overflow-hidden">
+            <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=700&h=900&fit=crop"
+              alt="Celeste Loh - Professional Realtor Portrait" class="w-full h-[450px] md:h-[600px] object-cover">
+            <div class="absolute inset-0 bg-gradient-to-t from-[#0A0A0A] via-transparent to-transparent"></div>
+          </div>
+          <div class="absolute -bottom-4 -right-4 md:bottom-6 md:right-6 glass-gold rounded-2xl p-5 shadow-2xl">
+            <div class="flex items-center gap-3">
+              <div class="w-12 h-12 rounded-full gold-gradient flex items-center justify-center">
+                <span class="iconify text-black text-xl" data-icon="mdi:trophy"></span>
+              </div>
+              <div>
+                <div class="text-sm font-semibold text-white">Mrs Singapore World</div>
+                <div class="text-xs text-gold-300">2024 · 4th Runner Up</div>
+              </div>
+            </div>
+          </div>
+          <div class="absolute top-6 left-6 glass-leaf rounded-2xl p-3">
+            <div class="flex items-center gap-1">
+              <span class="iconify text-gold-400 text-sm" data-icon="mdi:star"></span>
+              <span class="iconify text-gold-400 text-sm" data-icon="mdi:star"></span>
+              <span class="iconify text-gold-400 text-sm" data-icon="mdi:star"></span>
+              <span class="iconify text-gold-400 text-sm" data-icon="mdi:star"></span>
+              <span class="iconify text-gold-400 text-sm" data-icon="mdi:star"></span>
+              <span class="text-xs text-leaf-300 ml-1 font-medium">5.0</span>
+            </div>
+            <div class="text-[10px] text-neutral-400 mt-0.5">45 Google Reviews</div>
+          </div>
+        </div>
+        <div class="space-y-6 animate-in delay-200">
+          <div class="inline-flex items-center gap-2 glass-leaf rounded-full px-4 py-2">
+            <span class="iconify text-leaf-400" data-icon="mdi:account-star"></span>
+            <span class="text-xs font-medium text-leaf-300 tracking-wider uppercase">About Celeste Loh</span>
+          </div>
+          <h2 class="font-display text-3xl md:text-5xl font-bold tracking-tight leading-tight">
+            Realtor. Educator. <br><span class="gold-text">Hotelier.</span>
+          </h2>
+          <p class="text-neutral-300 leading-relaxed">
+            Celeste Loh is a multi-award-winning real estate consultant based in Singapore, whose service-oriented
+            approach has earned her a sterling reputation in the industry. As <strong class="text-gold-300">Mrs
+              Singapore World 2024 4th Runner Up</strong> and <strong class="text-gold-300">Mother of the Year
+              2024</strong>, she embodies grace, resilience, and excellence in everything she does.
+          </p>
+          <p class="text-neutral-400 leading-relaxed">
+            A proud mother of five and successful entrepreneur, Celeste combines her deep hospitality expertise with a
+            genuine passion for helping clients find their perfect home. Her 5.0-star Google rating across 45+ reviews
+            is a testament to her unwavering commitment to client satisfaction.
+          </p>
+          <div class="grid grid-cols-2 gap-4 pt-4">
+            <div class="glass rounded-2xl p-4 text-center">
+              <span class="iconify text-gold-400 text-2xl mb-2 mx-auto block" data-icon="mdi:home-city"></span>
+              <div class="text-sm font-semibold text-white">Residential Expert</div>
+              <div class="text-[10px] text-neutral-500 mt-1">HDB · Condo · Landed</div>
+            </div>
+            <div class="glass rounded-2xl p-4 text-center">
+              <span class="iconify text-leaf-400 text-2xl mb-2 mx-auto block"
+                data-icon="mdi:chart-timeline-variant"></span>
+              <div class="text-sm font-semibold text-white">Investment Pro</div>
+              <div class="text-[10px] text-neutral-500 mt-1">Portfolio Strategy</div>
+            </div>
+            <div class="glass rounded-2xl p-4 text-center">
+              <span class="iconify text-gold-400 text-2xl mb-2 mx-auto block" data-icon="mdi:school"></span>
+              <div class="text-sm font-semibold text-white">Educator</div>
+              <div class="text-[10px] text-neutral-500 mt-1">Training & Mentorship</div>
+            </div>
+            <div class="glass rounded-2xl p-4 text-center">
+              <span class="iconify text-leaf-400 text-2xl mb-2 mx-auto block" data-icon="mdi:hotel"></span>
+              <div class="text-sm font-semibold text-white">Hotelier</div>
+              <div class="text-[10px] text-neutral-500 mt-1">Luxury Hospitality</div>
+            </div>
+          </div>
+          <div class="flex flex-wrap gap-3 pt-2">
+            <a href="#contact" class="btn-gold px-6 py-3 text-xs tracking-wider uppercase">Get In Touch</a>
+            <a href="#services"
+              class="btn-outline-gold px-6 py-3 text-xs tracking-wider uppercase flex items-center gap-2">
+              Our Services <span class="iconify" data-icon="mdi:arrow-right"></span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="section-divider max-w-5xl mx-auto"></div>
+
+  <!-- ===== 4. PREMIUM SERVICES ===== -->
+  <section id="services" class="py-20 md:py-32">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-12 md:mb-16 animate-in">
+        <div class="inline-flex items-center gap-2 glass-gold rounded-full px-4 py-2 mb-4">
+          <span class="iconify text-gold-400" data-icon="mdi:diamond-stone"></span>
+          <span class="text-xs font-medium text-gold-300 tracking-wider uppercase">Premium Services</span>
+        </div>
+        <h2 class="font-display text-3xl md:text-5xl font-bold tracking-tight">
+          Tailored <span class="gold-text">Real Estate</span> Solutions
+        </h2>
+        <p class="text-neutral-400 mt-4 max-w-2xl mx-auto">From luxury residential sales to strategic investments,
+          Celeste provides a comprehensive suite of premium services designed to exceed your expectations.</p>
+      </div>
+      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+        <div
+          class="glass-gold rounded-2xl p-6 md:p-8 group hover:-translate-y-2 transition-all duration-300 animate-in delay-100">
+          <div
+            class="w-14 h-14 rounded-2xl gold-gradient flex items-center justify-center mb-5 group-hover:scale-110 transition-transform">
+            <span class="iconify text-black text-2xl" data-icon="mdi:home-search"></span>
+          </div>
+          <h3 class="font-display text-xl font-semibold mb-3">Residential Sales</h3>
+          <p class="text-neutral-400 text-sm leading-relaxed">Expert guidance for buying and selling HDB, condominiums,
+            and landed properties across Singapore's prime districts.</p>
+          <a href="#"
+            class="inline-flex items-center gap-1 text-gold-400 text-sm mt-4 group-hover:gap-2 transition-all">
+            Learn More <span class="iconify" data-icon="mdi:arrow-right"></span>
+          </a>
+        </div>
+        <div
+          class="glass-leaf rounded-2xl p-6 md:p-8 group hover:-translate-y-2 transition-all duration-300 animate-in delay-200">
+          <div
+            class="w-14 h-14 rounded-2xl leaf-gradient flex items-center justify-center mb-5 group-hover:scale-110 transition-transform">
+            <span class="iconify text-black text-2xl" data-icon="mdi:key-variant"></span>
+          </div>
+          <h3 class="font-display text-xl font-semibold mb-3">Luxury Rentals</h3>
+          <p class="text-neutral-400 text-sm leading-relaxed">Access Singapore's most exclusive rental properties, from
+            Sentosa cove villas to Orchard Road penthouses.</p>
+          <a href="#"
+            class="inline-flex items-center gap-1 text-leaf-400 text-sm mt-4 group-hover:gap-2 transition-all">
+            Learn More <span class="iconify" data-icon="mdi:arrow-right"></span>
+          </a>
+        </div>
+        <div
+          class="glass-gold rounded-2xl p-6 md:p-8 group hover:-translate-y-2 transition-all duration-300 animate-in delay-300">
+          <div
+            class="w-14 h-14 rounded-2xl gold-gradient flex items-center justify-center mb-5 group-hover:scale-110 transition-transform">
+            <span class="iconify text-black text-2xl" data-icon="mdi:office-building-cog"></span>
+          </div>
+          <h3 class="font-display text-xl font-semibold mb-3">Property Management</h3>
+          <p class="text-neutral-400 text-sm leading-relaxed">Comprehensive management services for property owners —
+            tenant sourcing, maintenance, and maximising your returns.</p>
+          <a href="#"
+            class="inline-flex items-center gap-1 text-gold-400 text-sm mt-4 group-hover:gap-2 transition-all">
+            Learn More <span class="iconify" data-icon="mdi:arrow-right"></span>
+          </a>
+        </div>
+        <div
+          class="glass-leaf rounded-2xl p-6 md:p-8 group hover:-translate-y-2 transition-all duration-300 animate-in delay-400">
+          <div
+            class="w-14 h-14 rounded-2xl leaf-gradient flex items-center justify-center mb-5 group-hover:scale-110 transition-transform">
+            <span class="iconify text-black text-2xl" data-icon="mdi:chart-areaspline"></span>
+          </div>
+          <h3 class="font-display text-xl font-semibold mb-3">Investment Consulting</h3>
+          <p class="text-neutral-400 text-sm leading-relaxed">Data-driven investment strategies for local and foreign
+            investors seeking premium returns in Singapore's market.</p>
+          <a href="#"
+            class="inline-flex items-center gap-1 text-leaf-400 text-sm mt-4 group-hover:gap-2 transition-all">
+            Learn More <span class="iconify" data-icon="mdi:arrow-right"></span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="section-divider max-w-5xl mx-auto"></div>
+
+  <!-- ===== 5. FEATURED PROPERTIES ===== -->
+  <section id="properties" class="py-20 md:py-32">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row md:items-end md:justify-between mb-12 md:mb-16 animate-in">
+        <div>
+          <div class="inline-flex items-center gap-2 glass-gold rounded-full px-4 py-2 mb-4">
+            <span class="iconify text-gold-400" data-icon="mdi:home-group"></span>
+            <span class="text-xs font-medium text-gold-300 tracking-wider uppercase">Featured Listings</span>
+          </div>
+          <h2 class="font-display text-3xl md:text-5xl font-bold tracking-tight">
+            Premium <span class="gold-text">Properties</span>
+          </h2>
+        </div>
+        <a href="#"
+          class="btn-outline-gold px-6 py-2.5 text-xs tracking-wider uppercase mt-4 md:mt-0 inline-flex items-center gap-2 w-fit">
+          View All Listings <span class="iconify" data-icon="mdi:arrow-right"></span>
+        </a>
+      </div>
+      <div class="masonry-grid">
+        <div class="property-card rounded-2xl overflow-hidden relative group cursor-pointer animate-in">
+          <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=600&h=750&fit=crop"
+            alt="Marina Bay Penthouse Luxury Living Room"
+            class="property-img w-full h-72 md:h-80 object-cover transition-transform duration-500">
+          <div
+            class="property-overlay absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent opacity-0 transition-opacity duration-300 flex flex-col justify-end p-5">
+            <div class="font-display text-xl font-semibold text-white">Marina Bay Penthouse</div>
+            <div class="text-sm text-gold-300 mt-1">Marina Bay · 4 Bed · 4 Bath · 3,200 sqft</div>
+            <div class="flex items-center justify-between mt-3">
+              <span class="font-display text-xl font-bold gold-text">$12.8M</span>
+              <span class="glass-gold rounded-full px-3 py-1 text-[10px] uppercase tracking-wider text-gold-300">View
+                Details</span>
+            </div>
+          </div>
+          <div
+            class="absolute top-3 right-3 glass-gold rounded-full px-3 py-1 text-[10px] uppercase tracking-wider text-gold-300 font-medium">
+            For Sale</div>
+        </div>
+        <div class="property-card rounded-2xl overflow-hidden relative group cursor-pointer animate-in delay-100">
+          <img src="https://images.unsplash.com/photo-1613490493576-7fde63acd811?w=600&h=500&fit=crop"
+            alt="Sentosa Cove Villa with Swimming Pool"
+            class="property-img w-full h-60 object-cover transition-transform duration-500">
+          <div
+            class="property-overlay absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent opacity-0 transition-opacity duration-300 flex flex-col justify-end p-5">
+            <div class="font-display text-xl font-semibold text-white">Sentosa Cove Villa</div>
+            <div class="text-sm text-gold-300 mt-1">Sentosa · 6 Bed · 7 Bath · 5,500 sqft</div>
+            <div class="flex items-center justify-between mt-3">
+              <span class="font-display text-xl font-bold gold-text">$18.5M</span>
+              <span class="glass-gold rounded-full px-3 py-1 text-[10px] uppercase tracking-wider text-gold-300">View
+                Details</span>
+            </div>
+          </div>
+          <div
+            class="absolute top-3 right-3 glass-leaf rounded-full px-3 py-1 text-[10px] uppercase tracking-wider text-leaf-300 font-medium">
+            Exclusive</div>
+        </div>
+        <div class="property-card rounded-2xl overflow-hidden relative group cursor-pointer animate-in delay-200">
+          <img src="https://images.unsplash.com/photo-1616594039964-ae9021a400a0?w=600&h=650&fit=crop"
+            alt="Orchard Residences Luxury Bedroom"
+            class="property-img w-full h-72 object-cover transition-transform duration-500">
+          <div
+            class="property-overlay absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent opacity-0 transition-opacity duration-300 flex flex-col justify-end p-5">
+            <div class="font-display text-xl font-semibold text-white">Orchard Residences</div>
+            <div class="text-sm text-gold-300 mt-1">Orchard · 3 Bed · 3 Bath · 1,800 sqft</div>
+            <div class="flex items-center justify-between mt-3">
+              <span class="font-display text-xl font-bold gold-text">$5.2M</span>
+              <span class="glass-gold rounded-full px-3 py-1 text-[10px] uppercase tracking-wider text-gold-300">View
+                Details</span>
+            </div>
+          </div>
+          <div
+            class="absolute top-3 right-3 glass-gold rounded-full px-3 py-1 text-[10px] uppercase tracking-wider text-gold-300 font-medium">
+            For Sale</div>
+        </div>
+        <div class="property-card rounded-2xl overflow-hidden relative group cursor-pointer animate-in delay-100">
+          <img src="https://images.unsplash.com/photo-1564013799919-ab600027ffc6?w=600&h=450&fit=crop"
+            alt="Holland Village Landed Terrace House"
+            class="property-img w-full h-56 object-cover transition-transform duration-500">
+          <div
+            class="property-overlay absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent opacity-0 transition-opacity duration-300 flex flex-col justify-end p-5">
+            <div class="font-display text-xl font-semibold text-white">Holland Village Terrace</div>
+            <div class="text-sm text-gold-300 mt-1">Holland · 4 Bed · 3 Bath · 2,400 sqft</div>
+            <div class="flex items-center justify-between mt-3">
+              <span class="font-display text-xl font-bold gold-text">$6.8M</span>
+              <span class="glass-gold rounded-full px-3 py-1 text-[10px] uppercase tracking-wider text-gold-300">View
+                Details</span>
+            </div>
+          </div>
+          <div
+            class="absolute top-3 right-3 glass-leaf rounded-full px-3 py-1 text-[10px] uppercase tracking-wider text-leaf-300 font-medium">
+            New Listing</div>
+        </div>
+        <div class="property-card rounded-2xl overflow-hidden relative group cursor-pointer animate-in delay-200">
+          <img src="https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?w=600&h=700&fit=crop"
+            alt="Tanjong Pagar Suite Modern Kitchen Dining"
+            class="property-img w-full h-80 object-cover transition-transform duration-500">
+          <div
+            class="property-overlay absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent opacity-0 transition-opacity duration-300 flex flex-col justify-end p-5">
+            <div class="font-display text-xl font-semibold text-white">Tanjong Pagar Suite</div>
+            <div class="text-sm text-gold-300 mt-1">Tanjong Pagar · 2 Bed · 2 Bath · 1,100 sqft</div>
+            <div class="flex items-center justify-between mt-3">
+              <span class="font-display text-xl font-bold gold-text">$3.5M</span>
+              <span class="glass-gold rounded-full px-3 py-1 text-[10px] uppercase tracking-wider text-gold-300">View
+                Details</span>
+            </div>
+          </div>
+          <div
+            class="absolute top-3 right-3 glass-gold rounded-full px-3 py-1 text-[10px] uppercase tracking-wider text-gold-300 font-medium">
+            For Rent</div>
+        </div>
+        <div class="property-card rounded-2xl overflow-hidden relative group cursor-pointer animate-in delay-300">
+          <img src="https://images.unsplash.com/photo-1600573472591-ee6b68d14c68?w=600&h=520&fit=crop"
+            alt="Bukit Timah Mansion Luxury Bathroom"
+            class="property-img w-full h-64 object-cover transition-transform duration-500">
+          <div
+            class="property-overlay absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent opacity-0 transition-opacity duration-300 flex flex-col justify-end p-5">
+            <div class="font-display text-xl font-semibold text-white">Bukit Timah Mansion</div>
+            <div class="text-sm text-gold-300 mt-1">Bukit Timah · 5 Bed · 5 Bath · 4,200 sqft</div>
+            <div class="flex items-center justify-between mt-3">
+              <span class="font-display text-xl font-bold gold-text">$9.6M</span>
+              <span class="glass-gold rounded-full px-3 py-1 text-[10px] uppercase tracking-wider text-gold-300">View
+                Details</span>
+            </div>
+          </div>
+          <div
+            class="absolute top-3 right-3 glass-gold rounded-full px-3 py-1 text-[10px] uppercase tracking-wider text-gold-300 font-medium">
+            For Sale</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="section-divider max-w-5xl mx-auto"></div>
+
+  <!-- ===== 6. TESTIMONIALS ===== -->
+  <section id="testimonials" class="py-20 md:py-32 overflow-hidden">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-12 md:mb-16 animate-in">
+        <div class="inline-flex items-center gap-2 glass-gold rounded-full px-4 py-2 mb-4">
+          <span class="iconify text-gold-400" data-icon="mdi:star-circle"></span>
+          <span class="text-xs font-medium text-gold-300 tracking-wider uppercase">Client Testimonials</span>
+        </div>
+        <h2 class="font-display text-3xl md:text-5xl font-bold tracking-tight">
+          Trusted by <span class="gold-text">Happy Homeowners</span>
+        </h2>
+        <div class="flex items-center justify-center gap-2 mt-4">
+          <div class="flex">
+            <span class="iconify text-gold-400 text-xl" data-icon="mdi:star"></span>
+            <span class="iconify text-gold-400 text-xl" data-icon="mdi:star"></span>
+            <span class="iconify text-gold-400 text-xl" data-icon="mdi:star"></span>
+            <span class="iconify text-gold-400 text-xl" data-icon="mdi:star"></span>
+            <span class="iconify text-gold-400 text-xl" data-icon="mdi:star"></span>
+          </div>
+          <span class="text-gold-400 font-semibold">5.0</span>
+          <span class="text-neutral-500 text-sm">from 45 Google Reviews</span>
+        </div>
+      </div>
+      <div class="relative animate-in">
+        <div class="overflow-hidden rounded-3xl">
+          <div id="testimonialTrack" class="testimonial-track">
+            <div class="min-w-full md:min-w-[50%] px-3">
+              <div class="glass-gold rounded-2xl p-6 md:p-8 h-full">
+                <div class="flex mb-3">
+                  <span class="iconify text-gold-400" data-icon="mdi:star"></span>
+                  <span class="iconify text-gold-400" data-icon="mdi:star"></span>
+                  <span class="iconify text-gold-400" data-icon="mdi:star"></span>
+                  <span class="iconify text-gold-400" data-icon="mdi:star"></span>
+                  <span class="iconify text-gold-400" data-icon="mdi:star"></span>
+                </div>
+                <p class="text-neutral-300 leading-relaxed mb-6">"Celeste made our dream home a reality! Her knowledge
+                  of the Singapore market is unmatched. She went above and beyond, even helping us with renovation
+                  recommendations. Truly exceptional service."</p>
+                <div class="flex items-center gap-3">
+                  <div
+                    class="w-10 h-10 rounded-full gold-gradient flex items-center justify-center text-black font-bold text-sm">
+                    JC</div>
+                  <div>
+                    <div class="text-sm font-semibold">James & Claire Tan</div>
+                    <div class="text-xs text-neutral-500">Bought at Marina Bay</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="min-w-full md:min-w-[50%] px-3">
+              <div class="glass-leaf rounded-2xl p-6 md:p-8 h-full">
+                <div class="flex mb-3">
+                  <span class="iconify text-gold-400" data-icon="mdi:star"></span>
+                  <span class="iconify text-gold-400" data-icon="mdi:star"></span>
+                  <span class="iconify text-gold-400" data-icon="mdi:star"></span>
+                  <span class="iconify text-gold-400" data-icon="mdi:star"></span>
+                  <span class="iconify text-gold-400" data-icon="mdi:star"></span>
+                </div>
+                <p class="text-neutral-300 leading-relaxed mb-6">"As a foreign investor, I needed someone who understood
+                  the nuances of Singapore property law. Celeste's expertise saved me both time and money. She's the
+                  best in the business!"</p>
+                <div class="flex items-center gap-3">
+                  <div
+                    class="w-10 h-10 rounded-full leaf-gradient flex items-center justify-center text-black font-bold text-sm">
+                    DL</div>
+                  <div>
+                    <div class="text-sm font-semibold">David Liu</div>
+                    <div class="text-xs text-neutral-500">Investment Property</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="min-w-full md:min-w-[50%] px-3">
+              <div class="glass-gold rounded-2xl p-6 md:p-8 h-full">
+                <div class="flex mb-3">
+                  <span class="iconify text-gold-400" data-icon="mdi:star"></span>
+                  <span class="iconify text-gold-400" data-icon="mdi:star"></span>
+                  <span class="iconify text-gold-400" data-icon="mdi:star"></span>
+                  <span class="iconify text-gold-400" data-icon="mdi:star"></span>
+                  <span class="iconify text-gold-400" data-icon="mdi:star"></span>
+                </div>
+                <p class="text-neutral-300 leading-relaxed mb-6">"We sold our HDB flat and upgraded to a condo
+                  seamlessly thanks to Celeste. Her negotiation skills are incredible — we got $50K above our asking
+                  price! Highly recommended."</p>
+                <div class="flex items-center gap-3">
+                  <div
+                    class="w-10 h-10 rounded-full gold-gradient flex items-center justify-center text-black font-bold text-sm">
+                    MW</div>
+                  <div>
+                    <div class="text-sm font-semibold">Michael & Wendy Ng</div>
+                    <div class="text-xs text-neutral-500">HDB Upgrade to Condo</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="min-w-full md:min-w-[50%] px-3">
+              <div class="glass-leaf rounded-2xl p-6 md:p-8 h-full">
+                <div class="flex mb-3">
+                  <span class="iconify text-gold-400" data-icon="mdi:star"></span>
+                  <span class="iconify text-gold-400" data-icon="mdi:star"></span>
+                  <span class="iconify text-gold-400" data-icon="mdi:star"></span>
+                  <span class="iconify text-gold-400" data-icon="mdi:star"></span>
+                  <span class="iconify text-gold-400" data-icon="mdi:star"></span>
+                </div>
+                <p class="text-neutral-300 leading-relaxed mb-6">"From the first meeting, Celeste made us feel like
+                  family. She found us the perfect rental in Sentosa within a week. Her responsiveness and warmth are
+                  truly rare in this industry."</p>
+                <div class="flex items-center gap-3">
+                  <div
+                    class="w-10 h-10 rounded-full leaf-gradient flex items-center justify-center text-black font-bold text-sm">
+                    SK</div>
+                  <div>
+                    <div class="text-sm font-semibold">Sarah Kim</div>
+                    <div class="text-xs text-neutral-500">Luxury Rental, Sentosa</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="min-w-full md:min-w-[50%] px-3">
+              <div class="glass-gold rounded-2xl p-6 md:p-8 h-full">
+                <div class="flex mb-3">
+                  <span class="iconify text-gold-400" data-icon="mdi:star"></span>
+                  <span class="iconify text-gold-400" data-icon="mdi:star"></span>
+                  <span class="iconify text-gold-400" data-icon="mdi:star"></span>
+                  <span class="iconify text-gold-400" data-icon="mdi:star"></span>
+                  <span class="iconify text-gold-400" data-icon="mdi:star"></span>
+                </div>
+                <p class="text-neutral-300 leading-relaxed mb-6">"Celeste's background in hospitality really shows. The
+                  level of care and attention to detail she provides is five-star. She turned a stressful process into
+                  an enjoyable journey."</p>
+                <div class="flex items-center gap-3">
+                  <div
+                    class="w-10 h-10 rounded-full gold-gradient flex items-center justify-center text-black font-bold text-sm">
+                    RP</div>
+                  <div>
+                    <div class="text-sm font-semibold">Robert & Priya Shah</div>
+                    <div class="text-xs text-neutral-500">First-Time Buyers</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="min-w-full md:min-w-[50%] px-3">
+              <div class="glass-leaf rounded-2xl p-6 md:p-8 h-full">
+                <div class="flex mb-3">
+                  <span class="iconify text-gold-400" data-icon="mdi:star"></span>
+                  <span class="iconify text-gold-400" data-icon="mdi:star"></span>
+                  <span class="iconify text-gold-400" data-icon="mdi:star"></span>
+                  <span class="iconify text-gold-400" data-icon="mdi:star"></span>
+                  <span class="iconify text-gold-400" data-icon="mdi:star"></span>
+                </div>
+                <p class="text-neutral-300 leading-relaxed mb-6">"I've worked with many agents in Singapore, but Celeste
+                  stands out. She's professional, honest, and always puts her clients first. My go-to recommendation for
+                  anyone looking for property."</p>
+                <div class="flex items-center gap-3">
+                  <div
+                    class="w-10 h-10 rounded-full leaf-gradient flex items-center justify-center text-black font-bold text-sm">
+                    TC</div>
+                  <div>
+                    <div class="text-sm font-semibold">Thomas Chua</div>
+                    <div class="text-xs text-neutral-500">Multiple Transactions</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="flex items-center justify-center gap-4 mt-8">
+          <button onclick="slideTestimonial(-1)"
+            class="w-10 h-10 rounded-full glass flex items-center justify-center hover:bg-white/10 transition-colors">
+            <span class="iconify text-gold-400" data-icon="mdi:chevron-left"></span>
+          </button>
+          <div id="carouselDots" class="flex gap-2"></div>
+          <button onclick="slideTestimonial(1)"
+            class="w-10 h-10 rounded-full glass flex items-center justify-center hover:bg-white/10 transition-colors">
+            <span class="iconify text-gold-400" data-icon="mdi:chevron-right"></span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="section-divider max-w-5xl mx-auto"></div>
+
+  <!-- ===== 7. PRICING / CONSULTATION ===== -->
+  <section id="pricing" class="py-20 md:py-32">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-12 md:mb-16 animate-in">
+        <div class="inline-flex items-center gap-2 glass-leaf rounded-full px-4 py-2 mb-4">
+          <span class="iconify text-leaf-400" data-icon="mdi:tag-heart"></span>
+          <span class="text-xs font-medium text-leaf-300 tracking-wider uppercase">Consultation Packages</span>
+        </div>
+        <h2 class="font-display text-3xl md:text-5xl font-bold tracking-tight">
+          Choose Your <span class="gold-text">Plan</span>
+        </h2>
+        <p class="text-neutral-400 mt-4 max-w-2xl mx-auto">Flexible consultation and service packages designed to match
+          your property goals and budget.</p>
+      </div>
+      <div class="grid md:grid-cols-3 gap-6 lg:gap-8">
+        <div
+          class="glass rounded-2xl p-6 md:p-8 relative group hover:-translate-y-2 transition-all duration-300 animate-in delay-100">
+          <div class="text-sm font-medium text-leaf-400 mb-2">Starter</div>
+          <h3 class="font-display text-2xl font-bold mb-1">Essential</h3>
+          <div class="flex items-baseline gap-1 mb-4">
+            <span class="text-neutral-500 text-sm">From</span>
+            <span class="font-display text-3xl font-bold gold-text">$888</span>
+          </div>
+          <p class="text-neutral-400 text-sm mb-6">Perfect for first-time buyers or sellers looking for expert guidance.
+          </p>
+          <ul class="space-y-3 mb-8">
+            <li class="flex items-center gap-2 text-sm text-neutral-300"><span class="iconify text-leaf-400"
+                data-icon="mdi:check-circle"></span> 1-on-1 Property Consultation</li>
+            <li class="flex items-center gap-2 text-sm text-neutral-300"><span class="iconify text-leaf-400"
+                data-icon="mdi:check-circle"></span> Market Analysis Report</li>
+            <li class="flex items-center gap-2 text-sm text-neutral-300"><span class="iconify text-leaf-400"
+                data-icon="mdi:check-circle"></span> Property Shortlisting (5)</li>
+            <li class="flex items-center gap-2 text-sm text-neutral-300"><span class="iconify text-leaf-400"
+                data-icon="mdi:check-circle"></span> Viewings Coordination</li>
+            <li class="flex items-center gap-2 text-sm text-neutral-500"><span class="iconify text-neutral-600"
+                data-icon="mdi:close-circle"></span> Home Staging</li>
+            <li class="flex items-center gap-2 text-sm text-neutral-500"><span class="iconify text-neutral-600"
+                data-icon="mdi:close-circle"></span> Investment Strategy</li>
+          </ul>
+          <button onclick="openEnquiry()" class="btn-outline-gold w-full py-3 text-xs tracking-wider uppercase">Get
+            Started</button>
+        </div>
+        <div
+          class="glass-gold rounded-2xl p-6 md:p-8 relative group hover:-translate-y-2 transition-all duration-300 animate-in delay-200 ring-1 ring-gold-500/30">
+          <div
+            class="absolute -top-3 left-1/2 -translate-x-1/2 gold-gradient rounded-full px-4 py-1 text-[10px] uppercase tracking-wider text-black font-bold">
+            Most Popular</div>
+          <div class="text-sm font-medium text-gold-400 mb-2">Premium</div>
+          <h3 class="font-display text-2xl font-bold mb-1">Concierge</h3>
+          <div class="flex items-baseline gap-1 mb-4">
+            <span class="text-neutral-500 text-sm">From</span>
+            <span class="font-display text-3xl font-bold gold-text">$2,888</span>
+          </div>
+          <p class="text-neutral-400 text-sm mb-6">Full-service property experience with personalised support at every
+            step.</p>
+          <ul class="space-y-3 mb-8">
+            <li class="flex items-center gap-2 text-sm text-neutral-300"><span class="iconify text-gold-400"
+                data-icon="mdi:check-circle"></span> Everything in Essential</li>
+            <li class="flex items-center gap-2 text-sm text-neutral-300"><span class="iconify text-gold-400"
+                data-icon="mdi:check-circle"></span> Unlimited Property Shortlisting</li>
+            <li class="flex items-center gap-2 text-sm text-neutral-300"><span class="iconify text-gold-400"
+                data-icon="mdi:check-circle"></span> Professional Home Staging</li>
+            <li class="flex items-center gap-2 text-sm text-neutral-300"><span class="iconify text-gold-400"
+                data-icon="mdi:check-circle"></span> Negotiation Strategy</li>
+            <li class="flex items-center gap-2 text-sm text-neutral-300"><span class="iconify text-gold-400"
+                data-icon="mdi:check-circle"></span> Legal & Financial Referrals</li>
+            <li class="flex items-center gap-2 text-sm text-neutral-500"><span class="iconify text-neutral-600"
+                data-icon="mdi:close-circle"></span> VIP Access</li>
+          </ul>
+          <button onclick="openEnquiry()" class="btn-gold w-full py-3 text-xs tracking-wider uppercase">Get
+            Started</button>
+        </div>
+        <div
+          class="glass rounded-2xl p-6 md:p-8 relative group hover:-translate-y-2 transition-all duration-300 animate-in delay-300">
+          <div class="text-sm font-medium text-leaf-400 mb-2">Exclusive</div>
+          <h3 class="font-display text-2xl font-bold mb-1">VIP Black</h3>
+          <div class="flex items-baseline gap-1 mb-4">
+            <span class="text-neutral-500 text-sm">Custom</span>
+            <span class="font-display text-3xl font-bold gold-text">Quote</span>
+          </div>
+          <p class="text-neutral-400 text-sm mb-6">White-glove service for discerning clients with the highest
+            expectations.</p>
+          <ul class="space-y-3 mb-8">
+            <li class="flex items-center gap-2 text-sm text-neutral-300"><span class="iconify text-leaf-400"
+                data-icon="mdi:check-circle"></span> Everything in Concierge</li>
+            <li class="flex items-center gap-2 text-sm text-neutral-300"><span class="iconify text-leaf-400"
+                data-icon="mdi:check-circle"></span> Off-Market & Pre-Launch Access</li>
+            <li class="flex items-center gap-2 text-sm text-neutral-300"><span class="iconify text-leaf-400"
+                data-icon="mdi:check-circle"></span> Dedicated Portfolio Manager</li>
+            <li class="flex items-center gap-2 text-sm text-neutral-300"><span class="iconify text-leaf-400"
+                data-icon="mdi:check-circle"></span> Interior Design Coordination</li>
+            <li class="flex items-center gap-2 text-sm text-neutral-300"><span class="iconify text-leaf-400"
+                data-icon="mdi:check-circle"></span> Investment Strategy Session</li>
+            <li class="flex items-center gap-2 text-sm text-neutral-300"><span class="iconify text-leaf-400"
+                data-icon="mdi:check-circle"></span> Priority 24/7 Support</li>
+          </ul>
+          <button onclick="openEnquiry()" class="btn-outline-gold w-full py-3 text-xs tracking-wider uppercase">Contact
+            Us</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="section-divider max-w-5xl mx-auto"></div>
+
+  <!-- ===== 8. EVENTS & OPEN HOUSES ===== -->
+  <section id="events" class="py-20 md:py-32">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-12 md:mb-16 animate-in">
+        <div class="inline-flex items-center gap-2 glass-gold rounded-full px-4 py-2 mb-4">
+          <span class="iconify text-gold-400" data-icon="mdi:calendar-star"></span>
+          <span class="text-xs font-medium text-gold-300 tracking-wider uppercase">Events & Open Houses</span>
+        </div>
+        <h2 class="font-display text-3xl md:text-5xl font-bold tracking-tight">
+          Upcoming <span class="gold-text">Viewings</span>
+        </h2>
+        <p class="text-neutral-400 mt-4 max-w-2xl mx-auto">Join Celeste for exclusive property tours and real estate
+          events in Singapore's most sought-after locations.</p>
+      </div>
+      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        <div
+          class="glass-gold rounded-2xl overflow-hidden group hover:-translate-y-2 transition-all duration-300 animate-in delay-100">
+          <div class="relative h-48 overflow-hidden">
+            <img src="https://images.unsplash.com/photo-1600585154526-990dced4db0d?w=600&h=400&fit=crop"
+              alt="Marina Bay Sands Residences Open House Interior"
+              class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+            <div class="absolute top-3 left-3 glass rounded-xl px-3 py-2 text-center min-w-[50px]">
+              <div class="text-lg font-bold gold-text leading-none">15</div>
+              <div class="text-[9px] uppercase text-neutral-400">Jun</div>
+            </div>
+          </div>
+          <div class="p-5">
+            <div class="inline-flex items-center gap-1 text-leaf-400 text-xs mb-2">
+              <span class="iconify" data-icon="mdi:clock-outline"></span> 10:00 AM – 2:00 PM
+            </div>
+            <h3 class="font-display text-lg font-semibold mb-2">Marina Bay Sands Residences Open House</h3>
+            <p class="text-neutral-400 text-sm mb-4">Exclusive viewing of 3 premium units with panoramic city views.
+              RSVP required.</p>
+            <button onclick="openEnquiry()" class="btn-outline-gold px-5 py-2 text-xs tracking-wider uppercase">RSVP
+              Now</button>
+          </div>
+        </div>
+        <div
+          class="glass-leaf rounded-2xl overflow-hidden group hover:-translate-y-2 transition-all duration-300 animate-in delay-200">
+          <div class="relative h-48 overflow-hidden">
+            <img src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?w=600&h=400&fit=crop"
+              alt="Sentosa Cove Luxury Villa Tour Exterior"
+              class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+            <div class="absolute top-3 left-3 glass rounded-xl px-3 py-2 text-center min-w-[50px]">
+              <div class="text-lg font-bold gold-text leading-none">22</div>
+              <div class="text-[9px] uppercase text-neutral-400">Jun</div>
+            </div>
+          </div>
+          <div class="p-5">
+            <div class="inline-flex items-center gap-1 text-leaf-400 text-xs mb-2">
+              <span class="iconify" data-icon="mdi:clock-outline"></span> 2:00 PM – 6:00 PM
+            </div>
+            <h3 class="font-display text-lg font-semibold mb-2">Sentosa Cove Luxury Villa Tour</h3>
+            <p class="text-neutral-400 text-sm mb-4">Private guided tour of Sentosa's most exclusive waterfront
+              properties. Limited slots.</p>
+            <button onclick="openEnquiry()" class="btn-outline-gold px-5 py-2 text-xs tracking-wider uppercase">RSVP
+              Now</button>
+          </div>
+        </div>
+        <div
+          class="glass-gold rounded-2xl overflow-hidden group hover:-translate-y-2 transition-all duration-300 animate-in delay-300">
+          <div class="relative h-48 overflow-hidden">
+            <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?w=600&h=400&fit=crop"
+              alt="Singapore Property Investment Seminar"
+              class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+            <div class="absolute top-3 left-3 glass rounded-xl px-3 py-2 text-center min-w-[50px]">
+              <div class="text-lg font-bold gold-text leading-none">05</div>
+              <div class="text-[9px] uppercase text-neutral-400">Jul</div>
+            </div>
+          </div>
+          <div class="p-5">
+            <div class="inline-flex items-center gap-1 text-leaf-400 text-xs mb-2">
+              <span class="iconify" data-icon="mdi:clock-outline"></span> 7:00 PM – 9:30 PM
+            </div>
+            <h3 class="font-display text-lg font-semibold mb-2">Singapore Property Investment Seminar</h3>
+            <p class="text-neutral-400 text-sm mb-4">Learn market trends, cooling measures impact, and investment
+              strategies from Celeste.</p>
+            <button onclick="openEnquiry()" class="btn-outline-gold px-5 py-2 text-xs tracking-wider uppercase">RSVP
+              Now</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="section-divider max-w-5xl mx-auto"></div>
+
+  <!-- ===== 9. CONTACT & LOCATION ===== -->
+  <section id="contact" class="py-20 md:py-32">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-12 md:mb-16 animate-in">
+        <div class="inline-flex items-center gap-2 glass-leaf rounded-full px-4 py-2 mb-4">
+          <span class="iconify text-leaf-400" data-icon="mdi:map-marker-radius"></span>
+          <span class="text-xs font-medium text-leaf-300 tracking-wider uppercase">Get In Touch</span>
+        </div>
+        <h2 class="font-display text-3xl md:text-5xl font-bold tracking-tight">
+          Let's Find Your <span class="gold-text">Dream Home</span>
+        </h2>
+      </div>
+      <div class="grid lg:grid-cols-2 gap-8 lg:gap-12">
+        <div class="space-y-6 animate-in">
+          <div class="grid sm:grid-cols-2 gap-4">
+            <a href="tel:+6597700775" class="glass-gold rounded-2xl p-5 group hover:bg-gold-500/10 transition-colors">
+              <span class="iconify text-gold-400 text-2xl mb-3 block" data-icon="mdi:phone"></span>
+              <div class="text-sm font-semibold text-white">Call Now</div>
+              <div class="text-gold-300 font-display text-lg mt-1">+65 9770 0775</div>
+            </a>
+            <a href="mailto:celestehrt@gmail.com"
+              class="glass-leaf rounded-2xl p-5 group hover:bg-leaf-500/10 transition-colors">
+              <span class="iconify text-leaf-400 text-2xl mb-3 block" data-icon="mdi:email"></span>
+              <div class="text-sm font-semibold text-white">Email</div>
+              <div class="text-leaf-300 text-sm mt-1 break-all">celestehrt@gmail.com</div>
+            </a>
+            <div class="glass rounded-2xl p-5">
+              <span class="iconify text-gold-400 text-2xl mb-3 block" data-icon="mdi:clock-outline"></span>
+              <div class="text-sm font-semibold text-white">Hours</div>
+              <div class="text-neutral-400 text-sm mt-1">Open 24 Hours</div>
+              <div class="text-leaf-400 text-xs mt-0.5">Available 7 days a week</div>
+            </div>
+            <div class="glass rounded-2xl p-5">
+              <span class="iconify text-leaf-400 text-2xl mb-3 block" data-icon="mdi:whatsapp"></span>
+              <div class="text-sm font-semibold text-white">WhatsApp</div>
+              <div class="text-neutral-400 text-sm mt-1">Quick Response</div>
+              <a href="https://wa.me/6597700775" class="text-leaf-400 text-xs mt-0.5 hover:underline">Chat Now →</a>
+            </div>
+          </div>
+          <form onsubmit="submitContact(event)" class="glass rounded-2xl p-6 space-y-4">
+            <h3 class="font-display text-xl font-semibold mb-2">Send a Message</h3>
+            <div class="grid sm:grid-cols-2 gap-4">
+              <input type="text" placeholder="Your Name" required
+                class="w-full bg-white/5 border border-white/10 rounded-xl px-4 py-3 text-sm text-white placeholder:text-neutral-500 focus:outline-none focus:border-gold-500/50 transition-colors">
+              <input type="tel" placeholder="Phone Number"
+                class="w-full bg-white/5 border border-white/10 rounded-xl px-4 py-3 text-sm text-white placeholder:text-neutral-500 focus:outline-none focus:border-gold-500/50 transition-colors">
+            </div>
+            <input type="email" placeholder="Email Address" required
+              class="w-full bg-white/5 border border-white/10 rounded-xl px-4 py-3 text-sm text-white placeholder:text-neutral-500 focus:outline-none focus:border-gold-500/50 transition-colors">
+            <textarea placeholder="How can Celeste help you?" rows="4"
+              class="w-full bg-white/5 border border-white/10 rounded-xl px-4 py-3 text-sm text-white placeholder:text-neutral-500 focus:outline-none focus:border-gold-500/50 transition-colors resize-none"></textarea>
+            <button type="submit" class="btn-gold px-8 py-3 text-sm tracking-wider uppercase w-full">Send
+              Message</button>
+            <p id="contactSuccess" class="hidden text-leaf-400 text-sm text-center font-medium">✓ Message sent! Celeste
+              will respond within 24 hours.</p>
+          </form>
+        </div>
+        <div class="animate-in delay-200">
+          <div class="glass rounded-2xl overflow-hidden h-full min-h-[400px] md:min-h-[500px]">
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d99770.07750000001!2d103.78!3d1.35!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x31da11238a8b9375%3A0x887869cf52abf5c4!2sSingapore!5e0!3m2!1sen!2ssg!4v1700000000000!5m2!1sen!2ssg"
+              width="100%" height="100%"
+              style="border:0; min-height:400px; filter:invert(0.9) hue-rotate(180deg) saturate(1.5) brightness(0.8);"
+              allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 10. FOOTER ===== -->
+  <footer class="border-t border-white/5 pt-16 pb-8">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-8 mb-12">
+        <div class="sm:col-span-2 lg:col-span-1">
+          <div class="flex items-center gap-2 mb-4">
+            <span class="font-display text-xl font-bold gold-text">Celeste Loh</span>
+          </div>
+          <p class="text-neutral-400 text-sm leading-relaxed mb-4">Award-winning real estate consultant in Singapore.
+            Your trusted partner for luxury properties and investment opportunities.</p>
+          <div class="flex gap-3">
+            <a href="#"
+              class="w-9 h-9 rounded-full glass flex items-center justify-center hover:bg-gold-500/20 transition-colors">
+              <span class="iconify text-gold-400 text-sm" data-icon="mdi:facebook"></span>
+            </a>
+            <a href="#"
+              class="w-9 h-9 rounded-full glass flex items-center justify-center hover:bg-gold-500/20 transition-colors">
+              <span class="iconify text-gold-400 text-sm" data-icon="mdi:instagram"></span>
+            </a>
+            <a href="#"
+              class="w-9 h-9 rounded-full glass flex items-center justify-center hover:bg-gold-500/20 transition-colors">
+              <span class="iconify text-gold-400 text-sm" data-icon="ic:baseline-tiktok"></span>
+            </a>
+            <a href="#"
+              class="w-9 h-9 rounded-full glass flex items-center justify-center hover:bg-red-500/20 transition-colors">
+              <span class="iconify text-red-400 text-sm" data-icon="mdi:youtube"></span>
+            </a>
+          </div>
+        </div>
+        <div>
+          <h4 class="text-sm font-semibold text-white mb-4 uppercase tracking-wider">Quick Links</h4>
+          <ul class="space-y-2.5">
+            <li><a href="#about" class="text-sm text-neutral-400 hover:text-gold-400 transition-colors">About
+                Celeste</a></li>
+            <li><a href="#services" class="text-sm text-neutral-400 hover:text-gold-400 transition-colors">Our
+                Services</a></li>
+            <li><a href="#properties" class="text-sm text-neutral-400 hover:text-gold-400 transition-colors">Featured
+                Properties</a></li>
+            <li><a href="#testimonials" class="text-sm text-neutral-400 hover:text-gold-400 transition-colors">Client
+                Reviews</a></li>
+            <li><a href="#pricing" class="text-sm text-neutral-400 hover:text-gold-400 transition-colors">Consultation
+                Plans</a></li>
+            <li><a href="#events" class="text-sm text-neutral-400 hover:text-gold-400 transition-colors">Open Houses</a>
+            </li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="text-sm font-semibold text-white mb-4 uppercase tracking-wider">Services</h4>
+          <ul class="space-y-2.5">
+            <li><a href="#" class="text-sm text-neutral-400 hover:text-gold-400 transition-colors">Residential Sales</a>
+            </li>
+            <li><a href="#" class="text-sm text-neutral-400 hover:text-gold-400 transition-colors">Luxury Rentals</a>
+            </li>
+            <li><a href="#" class="text-sm text-neutral-400 hover:text-gold-400 transition-colors">Property
+                Management</a></li>
+            <li><a href="#" class="text-sm text-neutral-400 hover:text-gold-400 transition-colors">Investment
+                Advisory</a></li>
+            <li><a href="#" class="text-sm text-neutral-400 hover:text-gold-400 transition-colors">Home Staging</a></li>
+            <li><a href="#" class="text-sm text-neutral-400 hover:text-gold-400 transition-colors">Market Valuation</a>
+            </li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="text-sm font-semibold text-white mb-4 uppercase tracking-wider">Newsletter</h4>
+          <p class="text-sm text-neutral-400 mb-4">Stay updated on exclusive listings and market insights.</p>
+          <form onsubmit="submitNewsletter(event)" class="space-y-3">
+            <input type="email" placeholder="Your email address" required
+              class="w-full bg-white/5 border border-white/10 rounded-xl px-4 py-2.5 text-sm text-white placeholder:text-neutral-500 focus:outline-none focus:border-gold-500/50 transition-colors">
+            <button type="submit" class="btn-gold w-full py-2.5 text-xs tracking-wider uppercase">Subscribe</button>
+            <p id="newsletterSuccess" class="hidden text-leaf-400 text-xs">✓ Subscribed successfully!</p>
+          </form>
+        </div>
+      </div>
+      <div class="border-t border-white/5 pt-8 flex flex-col sm:flex-row items-center justify-between gap-4">
+        <p class="text-xs text-neutral-500">© 2025 Celeste Loh Real Estate Singapore. All rights reserved.</p>
+        <p class="text-xs text-neutral-600">Developed by <span class="text-gold-500">Techyora</span></p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===== JAVASCRIPT ===== -->
+  <script>
+    // --- Header Scroll Effect ---
+    const header = document.getElementById('header');
+    window.addEventListener('scroll', () => {
+      if (window.scrollY > 60) {
+        header.style.background = 'rgba(10,10,10,0.85)';
+        header.style.backdropFilter = 'blur(16px)';
+        header.style.borderBottom = '1px solid rgba(201,168,76,0.1)';
+      } else {
+        header.style.background = 'transparent';
+        header.style.backdropFilter = 'none';
+        header.style.borderBottom = '1px solid transparent';
+      }
+    });
+
+    // --- Mobile Menu ---
+    let menuOpen = false;
+    function toggleMenu() {
+      menuOpen = !menuOpen;
+      const menu = document.getElementById('mobileMenu');
+      const b1 = document.getElementById('bar1');
+      const b2 = document.getElementById('bar2');
+      const b3 = document.getElementById('bar3');
+      if (menuOpen) {
+        menu.style.transform = 'translateX(0)';
+        b1.style.transform = 'rotate(45deg) translate(4px, 4px)';
+        b2.style.opacity = '0';
+        b3.style.transform = 'rotate(-45deg) translate(4px, -4px)';
+        b3.style.width = '1.5rem';
+        document.body.style.overflow = 'hidden';
+      } else {
+        menu.style.transform = 'translateX(100%)';
+        b1.style.transform = 'none';
+        b2.style.opacity = '1';
+        b3.style.transform = 'none';
+        b3.style.width = '1rem';
+        document.body.style.overflow = '';
+      }
+    }
+
+    // --- Enquiry Modal ---
+    function openEnquiry() {
+      const m = document.getElementById('enquiryModal');
+      m.classList.remove('hidden');
+      m.classList.add('flex');
+      document.body.style.overflow = 'hidden';
+    }
+    function closeEnquiry() {
+      const m = document.getElementById('enquiryModal');
+      m.classList.add('hidden');
+      m.classList.remove('flex');
+      document.body.style.overflow = '';
+    }
+    function submitEnquiry(e) {
+      e.preventDefault();
+      document.getElementById('enquirySuccess').classList.remove('hidden');
+      e.target.reset();
+      setTimeout(() => { closeEnquiry(); document.getElementById('enquirySuccess').classList.add('hidden'); }, 2500);
+    }
+
+    // --- Contact Form ---
+    function submitContact(e) {
+      e.preventDefault();
+      document.getElementById('contactSuccess').classList.remove('hidden');
+      e.target.reset();
+      setTimeout(() => { document.getElementById('contactSuccess').classList.add('hidden'); }, 4000);
+    }
+
+    // --- Newsletter ---
+    function submitNewsletter(e) {
+      e.preventDefault();
+      document.getElementById('newsletterSuccess').classList.remove('hidden');
+      e.target.reset();
+      setTimeout(() => { document.getElementById('newsletterSuccess').classList.add('hidden'); }, 4000);
+    }
+
+    // --- Testimonial Carousel ---
+    let currentSlide = 0;
+    const track = document.getElementById('testimonialTrack');
+    const totalSlides = track.children.length;
+    const dotsContainer = document.getElementById('carouselDots');
+
+    function getPerView() { return window.innerWidth >= 768 ? 2 : 1; }
+    function getMaxSlide() { return Math.max(0, totalSlides - getPerView()); }
+
+    // Build dots
+    function buildDots() {
+      dotsContainer.innerHTML = '';
+      const max = getMaxSlide();
+      for (let i = 0; i <= max; i++) {
+        const dot = document.createElement('button');
+        dot.className = `w-2 h-2 rounded-full transition-all duration-300 ${i === currentSlide ? 'bg-gold-400 w-6' : 'bg-neutral-600'}`;
+        dot.onclick = () => { currentSlide = i; updateCarousel(); };
+        dotsContainer.appendChild(dot);
+      }
+    }
+
+    function updateCarousel() {
+      const perView = getPerView();
+      const pct = (100 / perView) * currentSlide;
+      track.style.transform = `translateX(-${pct}%)`;
+      buildDots();
+    }
+
+    function slideTestimonial(dir) {
+      currentSlide = Math.max(0, Math.min(getMaxSlide(), currentSlide + dir));
+      updateCarousel();
+    }
+
+    buildDots();
+    window.addEventListener('resize', () => { currentSlide = Math.min(currentSlide, getMaxSlide()); updateCarousel(); });
+
+    // Auto-advance carousel
+    setInterval(() => {
+      if (currentSlide >= getMaxSlide()) currentSlide = 0;
+      else currentSlide++;
+      updateCarousel();
+    }, 5000);
+
+    // --- Scroll Animations ---
+    const animateEls = document.querySelectorAll('.animate-in');
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.1, rootMargin: '0px 0px -50px 0px' });
+    animateEls.forEach(el => observer.observe(el));
+
+    // --- Smooth Scroll ---
+    document.querySelectorAll('a[href^="#"]').forEach(a => {
+      a.addEventListener('click', e => {
+        e.preventDefault();
+        const target = document.querySelector(a.getAttribute('href'));
+        if (target) target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      });
+    });
+  </script>
+</body>
+
+</html>
